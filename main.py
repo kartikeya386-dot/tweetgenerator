@@ -16,7 +16,7 @@ tweet_chain = tweet_prompt|llm
 
 #print(response.content)
 
-st.header("Tweet Generator Yeah!")
+st.header("AI Tweeter")
 st.subheader("Generate Tweets using Generative AI")
 
 topic = st.text_input("Topic")
